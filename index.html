@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NMU Marketplace</title>
+<link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+    <div class="logo">NMU Marketplace</div>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#">Categories</a></li>
+        <li><a href="cart.html">Cart <span id="cart-count">0</span></a></li>
+        <li><a href="account.html">Account</a></li>
+    </ul>
+    <input type="text" id="searchBar" placeholder="Search products...">
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+    <h1>Welcome to NMU Marketplace</h1>
+    <p>Discover the best products for 2025!</p>
+</section>
+
+<!-- Featured Products -->
+<section class="products-section">
+    <h2>Featured Products</h2>
+    <div class="products-grid" id="productsGrid"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Details - NMU Marketplace</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav class="navbar">
+    <div class="logo">NMU Marketplace</div>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="cart.html">Cart <span id="cart-count">0</span></a></li>
+        <li><a href="account.html">Account</a></li>
+    </ul>
+</nav>
+
+<section class="product-detail" id="productDetail">
+    <!-- Product details will load here via JS -->
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cart - NMU Marketplace</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav class="navbar">
+    <div class="logo">NMU Marketplace</div>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="account.html">Account</a></li>
+    </ul>
+</nav>
+
+<section class="cart-section">
+    <h2>Your Cart</h2>
+    <div id="cartItems"></div>
+    <h3>Total: R<span id="cartTotal">0</span></h3>
+    <button onclick="proceedToCheckout()">Proceed to Checkout</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout - NMU Marketplace</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav class="navbar">
+    <div class="logo">NMU Marketplace</div>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="account.html">Account</a></li>
+    </ul>
+</nav>
+
+<section class="checkout-section">
+    <h2>Checkout</h2>
+    <form id="checkoutForm">
+        <input type="text" placeholder="Full Name" id="name" required>
+        <input type="email" placeholder="Email" id="email" required>
+        <input type="text" placeholder="Address" id="address" required>
+        <button type="submit">Place Order</button>
+    </form>
+    <div id="orderSuccess" style="display:none;">
+        <h3>Thank you for your order!</h3>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Account - NMU Marketplace</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav class="navbar">
+    <div class="logo">NMU Marketplace</div>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="cart.html">Cart</a></li>
+    </ul>
+</nav>
+
+<section class="account-section">
+    <h2>Login / Signup</h2>
+    <form id="loginForm">
+        <input type="email" id="loginEmail" placeholder="Email" required>
+        <input type="password" id="loginPass" placeholder="Password" required>
+        <button type="submit">Login</button>
+    </form>
+    <form id="signupForm">
+        <input type="email" id="signupEmail" placeholder="Email" required>
+        <input type="password" id="signupPass" placeholder="Password" required>
+        <button type="submit">Sign Up</button>
+    </form>
+    <div id="userInfo" style="display:none;">
+        <h3>Welcome, <span id="userEmail"></span></h3>
+        <button onclick="logout()">Logout</button>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Policies - NMU Marketplace</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav class="navbar">
+    <div class="logo">NMU Marketplace</div>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+    </ul>
+</nav>
+
+<section class="policies-section">
+    <h2>Privacy Policy</h2>
+    <p>Your privacy is protected at NMU Marketplace...</p>
+
+    <h2>Terms & Conditions</h2>
+    <p>By using this website, you agree to the following terms...</p>
+
+    <h2>Shipping & Returns</h2>
+    <p>We provide fast shipping and easy returns...</p>
+</section>
+
+</body>
+</html>
